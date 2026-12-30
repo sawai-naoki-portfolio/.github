@@ -8,6 +8,7 @@
 [![Tech-Tan test](https://github.com/sawai-naoki-portfolio/Tech-Tan/actions/workflows/test.yml/badge.svg)](https://github.com/sawai-naoki-portfolio/Tech-Tan/actions/workflows/test.yml)
 [![PromptVault test](https://github.com/sawai-naoki-portfolio/PromptVault/actions/workflows/test.yml/badge.svg)](https://github.com/sawai-naoki-portfolio/PromptVault/actions/workflows/test.yml)
 [![SportsStadium core](https://github.com/sawai-naoki-portfolio/SportsStadium/actions/workflows/core.yml/badge.svg)](https://github.com/sawai-naoki-portfolio/SportsStadium/actions/workflows/core.yml)
+[![aPieceOfCake core](https://github.com/sawai-naoki-portfolio/aPieceOfCake/actions/workflows/core.yml/badge.svg)](https://github.com/sawai-naoki-portfolio/aPieceOfCake/actions/workflows/core.yml)
 [![fanT CI](https://github.com/sawai-naoki-portfolio/fanT/actions/workflows/ci.yml/badge.svg)](https://github.com/sawai-naoki-portfolio/fanT/actions/workflows/ci.yml)
 
 個人で企画し、生成 AI（Claude Code）を使って開発した 11 作品です。
@@ -97,7 +98,7 @@ LLM・音声合成・画像生成の 3 つの AI を、既製のモデルを使�
 <a href="https://github.com/sawai-naoki-portfolio/aPieceOfCake"><img src="https://raw.githubusercontent.com/sawai-naoki-portfolio/aPieceOfCake/main/Docs/Screenshots/05_stage1_cut.png" alt="ピース・オブ・ケーキ"></a>
 <h3><a href="https://github.com/sawai-naoki-portfolio/aPieceOfCake">ピース・オブ・ケーキ</a></h3>
 小人のパティシエ見習いが巨大なケーキの上を進む横スクロールのパズルアクション。ケーキを切って足場にし、食べて能力を得る。ルールは Unity 非依存の決定的なコードで、HTML 試作品とフレーム単位で一致することをテストで確認。<br>
-<b>Unity 6 / C#</b> ・ C# 約 6,600 行 ・ テスト 53 件（EditMode）<br>
+<b>Unity 6 / C#</b> ・ C# 約 6,600 行 ・ テスト 53 件 ・ CI（Unity なしで実行）<br>
 2026 年 10 月 31 日〜11 月 1 日 ・ 未公開<br>
 <a href="https://github.com/sawai-naoki-portfolio/aPieceOfCake/blob/main/Docs/README.md">設計ドキュメント</a>
 </td>
@@ -132,7 +133,7 @@ LLM・音声合成・画像生成の 3 つの AI を、既製のモデルを使�
 |---|---|
 | 自分で行ったこと | 企画（何を・誰のために作るか）、仕様決め、設計の判断（何を作らないかを含む）、AI が書いたコードのレビュー、テストでの検証 |
 | AI を活用したこと | 実装と、README・設計資料（`Doc/`）などのドキュメント作成 |
-| 動作を確かめる仕組み | ロジックを UI から切り離した単体テスト、GitHub Actions の CI（VECTOR・LiveDesign・Privacy Asset Checker・テク単・PromptVault・SWING-LLM・簿記単・fanT。スポーツスタジアムは Unity 非依存の部分のみ）、配当の全列挙とシミュレーションによる裏付け（VECTOR）、依存の向きを強制する構造テスト（LiveDesign）、学習パイプラインに組み込んだ評価ゲート（SWING-LLM） |
+| 動作を確かめる仕組み | ロジックを UI から切り離した単体テスト、GitHub Actions の CI（VECTOR・LiveDesign・Privacy Asset Checker・テク単・PromptVault・SWING-LLM・簿記単・ピース・オブ・ケーキ・fanT。スポーツスタジアムは Unity 非依存の部分のみ、RealTennis は文書・設定・Python の検査のみ）、配当の全列挙とシミュレーションによる裏付け（VECTOR）、依存の向きを強制する構造テスト（LiveDesign）、学習パイプラインに組み込んだ評価ゲート（SWING-LLM） |
 
 | 作品 | 開発時期（コミットの記録） |
 |---|---|
@@ -193,7 +194,7 @@ LLM・音声合成・画像生成の 3 つの AI を、既製のモデルを使�
 | ゲーム（Unity / C#、Unreal Engine / C++） | Unity 6・URP・uGUI、Input System、自前のボール物理・先読み AI、手続き的生成（メッシュ・テクスチャ・音）、テンプレートメソッド・SOLID、HMAC によるセーブ改ざん検知、決定的なルールエンジンと参照解法による自動プレイ、Unreal Engine 5.8・C++ のシミュレーションと自動テスト（CQTest） | VECTOR CASINO RESORT・スポーツスタジアム・ピース・オブ・ケーキ・RealTennis |
 | AI・機械学習（Python / PyTorch） | Transformer（Multi-Head Latent Attention・Sparse MoE・RoPE・KV キャッシュ・投機的デコード）、事前学習・SFT・DPO・GRPO・LoRA、RAG（BM25・FAISS・RRF・Self-RAG）、TTS（ニューラル音声コーデック・Flow Matching）、画像生成（VAE・DiT・Rectified Flow）、評価設計、FastAPI・WebSocket | SWING-LLM |
 | 数理・アルゴリズム | 確率の全列挙・動的計画法、後ろ向き帰納（最善手）、モンテカルロ検証、表記ゆれの正規化、PBKDF2・AES-GCM | VECTOR CASINO RESORT・テク単・Privacy Asset Checker |
-| 品質・開発プロセス | 単体・結合・ウィジェット・PlayMode テスト、GitHub Actions（CI）、構造テスト（依存の向き）、静的解析、要件定義・画面定義・UML、生成 AI を使った開発 | 全作品（CI は VECTOR・LiveDesign・Privacy Asset Checker・テク単・PromptVault・SWING-LLM・簿記単・fanT と RealTennis（文書・設定・Python の検査のみ。C++ のテストは公開版の CI に含まない）、スポーツスタジアム（Unity 非依存の部分のみ）、PlayMode テストはスポーツスタジアム、構造テストは LiveDesign） |
+| 品質・開発プロセス | 単体・結合・ウィジェット・PlayMode テスト、GitHub Actions（CI）、構造テスト（依存の向き）、静的解析、要件定義・画面定義・UML、生成 AI を使った開発 | 全作品（CI は VECTOR・LiveDesign・Privacy Asset Checker・テク単・PromptVault・SWING-LLM・簿記単・ピース・オブ・ケーキ・fanT と RealTennis（文書・設定・Python の検査のみ。C++ のテストは公開版の CI に含まない）、スポーツスタジアム（Unity 非依存の部分のみ）、PlayMode テストはスポーツスタジアム、構造テストは LiveDesign） |
 
 ### テストの実行結果（公開版の作成時に再実行したもの、および GitHub Actions で成功を確認したもの）
 
@@ -208,10 +209,11 @@ LLM・音声合成・画像生成の 3 つの AI を、既製のモデルを使�
 | テク単 | GitHub Actions `test.yml`（`flutter analyze`・`flutter test`） | main で成功（手元では再実行していない） |
 | PromptVault | GitHub Actions `test.yml`（`flutter analyze`・`flutter test`） | main で成功。143 件 pass、画像生成用の 7 件は skip（`Doc/test-report.md`）。手元では再実行していない |
 | スポーツスタジアム（CI） | GitHub Actions `core.yml`（Unity 非依存の `TennisScoreTests` を .NET 8 で） | main で成功。Unity の EditMode / PlayMode は CI では実行していない |
+| ピース・オブ・ケーキ | `dotnet test Tools/CoreTests`（Unity 非依存のルールと EditMode テストを .NET 8 で） | 53 件すべて成功。GitHub Actions `core.yml` でも同じテストを実行 |
 | fanT | GitHub Actions `ci.yml` | main で成功。モバイルの Vitest は 50 ファイル・257 テストすべて成功（`docs/requirements/08-implementation-status.md`）。手元では再実行していない |
 
-VECTOR CASINO RESORT・LiveDesign・SWING-LLM・簿記単・fanT は、プッシュごとに GitHub Actions でも同じテストを実行しています（上のバッジ）。Privacy Asset Checker・テク単・PromptVault も、GitHub Actions（`test.yml`）で `flutter analyze` と `flutter test` を実行し、各 main で成功を確認しました。スポーツスタジアムの CI（`core.yml`）が実行するのは、Unity 非依存の `TennisScoreTests`（9 件）だけです。
-再実行していないのは、Unity の EditMode / PlayMode テスト（スポーツスタジアム、ピース・オブ・ケーキ、VECTOR の Unity 側）と、ピース・オブ・ケーキの全テストです（作業環境に Unity がないため）。RealTennis の自動テスト 307 件（`TEST_METHOD` の数）も、Unreal Engine がないため実行していません。公開版の CI は文書・設定・Python の検査で、C++ のビルドとテストは含みません。ピース・オブ・ケーキ（EditMode テスト 53 件）の件数・行数は、ソースを静的に数えた値です（内訳は `Docs/06_Testing.md`）。テストの内容と件数は、各リポジトリの `Doc/test-report.md`（ピース・オブ・ケーキは `Docs/06_Testing.md`）にあります。
+VECTOR CASINO RESORT・LiveDesign・SWING-LLM・簿記単・fanT は、プッシュごとに GitHub Actions でも同じテストを実行しています（上のバッジ）。Privacy Asset Checker・テク単・PromptVault も、GitHub Actions（`test.yml`）で `flutter analyze` と `flutter test` を実行し、各 main で成功を確認しました。スポーツスタジアムの CI（`core.yml`）が実行するのは、Unity 非依存の `TennisScoreTests`（9 件）だけです。ピース・オブ・ケーキの CI（`core.yml`）は、テスト 53 件すべてを Unity なしで実行します（Unity の JSON 読み込みは代用品に置き換え）。
+再実行していないのは、Unity 上での EditMode / PlayMode テスト（スポーツスタジアム、ピース・オブ・ケーキ、VECTOR の Unity 側）です（作業環境に Unity がないため）。RealTennis の自動テスト 307 件（`TEST_METHOD` の数）も、Unreal Engine がないため実行していません。公開版の CI は文書・設定・Python の検査で、C++ のビルドとテストは含みません。テストの内容と件数は、各リポジトリの `Doc/test-report.md`（ピース・オブ・ケーキは `Docs/06_Testing.md`）にあります。
 
 <details>
 <summary><b>公開にあたって</b></summary>
@@ -236,7 +238,3 @@ VECTOR CASINO RESORT のパッケージ名（`com.dorachan121.vector`）やス�
 
 - **名前:** 澤井直輝
 - **連絡先:** naoki.sawai1201@gmail.com
-
-### 連絡先
-
-メール: naoki.sawai1201@gmail.com
