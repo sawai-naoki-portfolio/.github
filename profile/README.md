@@ -16,6 +16,8 @@
 **「ロジックを UI から切り離してテストする」「やらないことを決めて理由を残す」「設計を図と文書で説明できるようにする」**
 ことを大切にしています。
 
+まず見ていただきたいのは、配当を全列挙などの計算で検証したゲーム [VECTOR CASINO RESORT](https://github.com/sawai-naoki-portfolio/vector)、ノードをつないでゲームを作れる Web サービス [LiveDesign](https://github.com/sawai-naoki-portfolio/LiveDesign)、Google Play で公開済みのアプリ [簿記単](https://github.com/sawai-naoki-portfolio/bokitan-app) の 3 作品です。
+
 **このページの見方**
 
 1. 下の作品一覧で、作品ごとの概要・技術・規模・開発時期をつかむ
