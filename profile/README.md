@@ -153,7 +153,7 @@ LLM・音声合成・画像生成の 3 つの AI を、既製のモデルを使�
 
 ### PR 運用の実例
 
-公開版は [RealTennis](https://github.com/sawai-naoki-portfolio/RealTennis)（Unreal Engine 5.8 / C++。履歴は移していません）です。元の開発リポジトリ dorachan121/RealTennis（非公開）では、`main` へは PR 経由でのみ変更を入れる規約で開発しています。対応内容ごとにブランチを切り、細かくコミットし、CI（文書・設定の検査と C++ のビルド・自動テスト）が通ってからマージします。PR 番号は #191 まで進んでいます（2026-11-04〜11-22 の 192 コミット）。このリポジトリは非公開のため、ここに挙げた PR の記録を直接ご確認いただくことはできません。
+公開版は [RealTennis](https://github.com/sawai-naoki-portfolio/RealTennis)（Unreal Engine 5.8 / C++。履歴は移していません）です。元の開発リポジトリ naoki-sawai-dev/RealTennis（非公開）では、`main` へは PR 経由でのみ変更を入れる規約で開発しています。対応内容ごとにブランチを切り、細かくコミットし、CI（文書・設定の検査と C++ のビルド・自動テスト）が通ってからマージします。PR 番号は #191 まで進んでいます（2026-11-04〜11-22 の 192 コミット）。このリポジトリは非公開のため、ここに挙げた PR の記録を直接ご確認いただくことはできません。
 
 | PR | タイトル | 何を直したか／なぜか（タイトルから読み取れる範囲） |
 |---|---|---|
@@ -232,7 +232,7 @@ VECTOR CASINO RESORT・LiveDesign・SWING-LLM・簿記単・fanT は、プッシ
 | SWING-LLM の学習済みの重み | 学習で生成するため |
 | SWING-LLM の学習用に集めた論文の本文と Wikipedia のコーパス | 第三者の著作物のため。パイプラインが取得し直す |
 
-VECTOR CASINO RESORT のパッケージ名（`com.dorachan121.vector`）やストア用の資料に出てくる「dorachan121」は、開発に使っている個人アカウントの名前です。
+VECTOR CASINO RESORT のパッケージ名（`com.dorachan121.vector`）やストア用の資料に出てくる「dorachan121」は旧個人アカウント名で、現在の個人アカウント名は「naoki-sawai-dev」です。
 
 </details>
 
